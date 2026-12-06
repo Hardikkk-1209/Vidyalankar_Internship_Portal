@@ -106,7 +106,7 @@ export function InternshipForm({ internship, onDone, onCancel }: { internship?: 
   return (
     <form onSubmit={save} className="stack" noValidate>
       <div className="form-grid">
-        <TextField label="Full name" value={f.full_name} onChange={set('full_name')} error={errs.full_name} autoComplete="name" required />
+        <TextField label="Full name" placeholder="e.g. Hardik Patil" value={f.full_name} onChange={set('full_name')} error={errs.full_name} autoComplete="name" required />
         <TextField label="Roll number" value={f.roll_number} onChange={set('roll_number')} error={errs.roll_number} hint="Saved exactly as typed, so leading zeros are kept." inputMode="text" required />
         <SelectField label="Branch" value={f.department} onChange={(e) => changeDepartment(e.target.value)} error={errs.department} required>
           <option value="">Select your branch…</option>
@@ -117,7 +117,7 @@ export function InternshipForm({ internship, onDone, onCancel }: { internship?: 
           placeholder="Search and select your mentor" disabledText="Select your branch first"
           emptyText={`No faculty are available for ${f.department} right now. Please contact the administrator.`}
           hint={!f.department ? 'Select your department first to view available mentors.' : faculty.error ? 'Could not load faculty — please retry.' : noFaculty ? undefined : `${options.filter((o) => !o.disabled).length} faculty in ${f.department}`} />
-        <TextField label="Company name" value={f.company_name} onChange={set('company_name')} error={errs.company_name} required />
+        <TextField label="Company name" placeholder="e.g. Infosys, TCS, a startup…" value={f.company_name} onChange={set('company_name')} error={errs.company_name} required />
         <TextField label="Internship domain" value={f.domain} onChange={set('domain')} error={errs.domain} placeholder="e.g. Machine Learning, Web Development" required />
         <TextField label="Internship start date" type="date" value={f.start_date} onChange={(e) => { const v = e.target.value; setF((s) => ({ ...s, start_date: v, end_date: s.end_date || (v ? isoDay(addMonths(new Date(v), 2)) : '') })); }} error={errs.start_date} required />
         <TextField label="Internship end date" type="date" value={f.end_date} min={f.start_date || undefined} onChange={set('end_date')} error={errs.end_date} required />

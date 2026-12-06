@@ -41,7 +41,7 @@ export default function ProfilePage() {
         </div>
         <form onSubmit={save} className="stack" noValidate>
           <div className="form-grid">
-            <TextField label="Full name" value={f.full_name} onChange={set('full_name')} required />
+            <TextField label="Full name" placeholder="e.g. Hardik Patil" value={f.full_name} onChange={set('full_name')} required />
             <TextField label="Email" value={p.email} disabled hint="Your sign-in email can’t be changed." />
             {p.role === 'student' && <>
               <SelectField label="Department" value={f.branch} onChange={(e) => setF((s) => ({ ...s, branch: e.target.value }))}><option value="">Choose…</option>{(depts.data ?? []).map((d) => <option key={d.code} value={d.code}>{d.code} — {d.name}</option>)}</SelectField>

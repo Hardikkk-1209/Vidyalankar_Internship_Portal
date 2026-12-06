@@ -37,7 +37,7 @@ export default function Register({ role }: { role: 'student' | 'mentor' }) {
         <p className="muted" style={{ marginTop: 6 }}>{role === 'student' ? `Use your official @${STUDENT_DOMAIN} email and choose a password.` : 'Register with your official college email and choose a password. You’ll pick your name from the faculty list next.'}</p>
       </div>
       <form onSubmit={submit} className="stack" noValidate>
-        <TextField label="Full name" required autoComplete="name" value={f.fullName} onChange={set('fullName')} error={errs.fullName} />
+        <TextField label="Full name" required autoComplete="name" placeholder="e.g. Hardik Patil" value={f.fullName} onChange={set('fullName')} error={errs.fullName} />
         <TextField label={role === 'student' ? 'College email' : 'Official email'} type="email" required autoComplete="email" value={f.email} onChange={set('email')}
           placeholder={role === 'student' ? `firstname.lastname24@${STUDENT_DOMAIN}` : `name@${MENTOR_DOMAINS[0]}`} />
         <div className="form-grid">
