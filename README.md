@@ -4,7 +4,7 @@ A role-based portal for Vidyalankar Institute of Technology: students record the
 updates and certificates; mentors review them; administrators manage people, records, analytics and reports.
 
 **Stack:** React 18 + TypeScript + Vite · React Router · TanStack Query · Supabase (Auth, Postgres, private Storage, RLS) ·
-Recharts · jsPDF / pdf-lib / JSZip (lazy-loaded). Plain CSS design tokens with separate light and dark themes.
+Recharts · jsPDF / pdf-lib / JSZip (lazy-loaded). Plain CSS design tokens (light theme).
 
 ## How security works (read this first)
 
