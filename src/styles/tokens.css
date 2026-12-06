@@ -1,0 +1,111 @@
+/* ------------------------------------------------------------------
+   Design tokens. Minimal and calm: lavender, orange and pink on soft white.
+   light = airy lavender canvas, white surfaces, near-black ink
+   dark  = violet-black surfaces, lavender accents
+   ------------------------------------------------------------------ */
+:root {
+  --font: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* radii & spacing */
+  --r-xs: 6px; --r-sm: 10px; --r-md: 14px; --r-lg: 18px; --r-xl: 24px;
+  --sidebar-w: 248px; --sidebar-w-collapsed: 76px;
+
+  /* type scale */
+  --t-xs: 12px; --t-sm: 13px; --t-md: 14.5px; --t-lg: 17px; --t-xl: 22px; --t-2xl: 28px;
+}
+
+/* palette taken from the reference dashboard: lavender, orange, pink on soft white, near-black ink */
+:root, :root[data-theme='light'] {
+  color-scheme: light;
+  --canvas: #f4f2fc;
+  --shell: #ffffff;
+  --shell-border: #e6e2f6;
+  --panel: #ffffff;
+  --panel-2: #f6f4fd;
+  --panel-3: #ebe7fa;
+  --hover: rgba(139, 120, 240, .09);
+  --line: #ebe8f6;
+  --line-strong: #d9d4ee;
+
+  --ink: #17112b;
+  --ink-2: #5d5775;
+  --ink-3: #9a95b0;
+
+  --brand: #17112b;
+  --brand-ink: #ffffff;
+  --brand-soft: #dcd6fb;
+  --brand-soft-ink: #2c2170;
+  --accent: #f9a95b;
+  --accent-ink: #3a2208;
+  --focus: #7f6df0;
+
+  --tint-lav: #cbc3f8;   --tint-lav-ink: #2c2170;      /* lavender */
+  --tint-mint: #cdebe6;  --tint-mint-ink: #1c5f58;     /* soft teal */
+  --tint-peach: #fdd7ab; --tint-peach-ink: #8a4a12;    /* orange */
+  --tint-sky: #d3e4f6;   --tint-sky-ink: #2b5f84;      /* pale blue */
+  --tint-butter: #f8e9a8; --tint-butter-ink: #77610d;  /* butter */
+  --tint-rose: #fdbdee;  --tint-rose-ink: #9b2a7e;     /* pink */
+
+  --ok: #2e9b69;   --ok-soft: #d9f0e3;  --ok-ink: #1a6a47;
+  --warn: #d28a1c; --warn-soft: #fbecc9; --warn-ink: #85560a;
+  --bad: #cf4c3c;  --bad-soft: #fbe0da; --bad-ink: #94281b;
+  --info: #7f6df0; --info-soft: #e4dffc; --info-ink: #3d2fa0;
+
+  --shadow-sm: 0 1px 2px rgba(23, 17, 43, .05);
+  --shadow-md: 0 8px 22px -12px rgba(23, 17, 43, .2);
+  --shadow-lg: 0 22px 54px -22px rgba(23, 17, 43, .3);
+  --shadow-shell: none;
+
+  --c1: #8f7df0; --c2: #f9a95b; --c3: #fc8de3; --c4: #5fb7b0; --c5: #e3c65a; --c6: #6aa6d3;
+  --grid: #ece9f8;
+  --skeleton-a: #efecfa; --skeleton-b: #f8f6fe;
+  --overlay: rgba(23, 17, 43, .42);
+}
+
+/* dark: deep violet-black surfaces with the same lavender / orange / pink accents */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --canvas: #120e1f;
+  --shell: #17122a;
+  --shell-border: rgba(255, 255, 255, .06);
+  --panel: #1c1633;
+  --panel-2: #231c3d;
+  --panel-3: #2d2550;
+  --hover: rgba(185, 174, 243, .1);
+  --line: #2b2447;
+  --line-strong: #3b3260;
+
+  --ink: #efeafc;
+  --ink-2: #b3acd0;
+  --ink-3: #8179a3;
+
+  --brand: #c9c0fa;
+  --brand-ink: #17112b;
+  --brand-soft: #2f2656;
+  --brand-soft-ink: #d9d3fc;
+  --accent: #f9b46f;
+  --accent-ink: #2a1708;
+  --focus: #a99bf5;
+
+  --tint-lav: #2d2457;   --tint-lav-ink: #d4cdfb;
+  --tint-mint: #173633;  --tint-mint-ink: #a6e3dc;
+  --tint-peach: #45301b; --tint-peach-ink: #ffd2a1;
+  --tint-sky: #1e3346;   --tint-sky-ink: #b5d9ee;
+  --tint-butter: #3a3417; --tint-butter-ink: #f1dc8f;
+  --tint-rose: #46203f;  --tint-rose-ink: #ffc1ee;
+
+  --ok: #54c993;   --ok-soft: #173a2a;  --ok-ink: #9be5c1;
+  --warn: #efb04b; --warn-soft: #3d3014; --warn-ink: #f5cf8b;
+  --bad: #ff8570;  --bad-soft: #452019; --bad-ink: #ffb7aa;
+  --info: #a99bf5; --info-soft: #2a2250; --info-ink: #d4cdfb;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .35);
+  --shadow-md: 0 10px 28px -12px rgba(0, 0, 0, .55);
+  --shadow-lg: 0 28px 64px -26px rgba(0, 0, 0, .75);
+  --shadow-shell: none;
+
+  --c1: #a99bf5; --c2: #f9b46f; --c3: #fc9be6; --c4: #72cdc4; --c5: #ecd16c; --c6: #7fb6dc;
+  --grid: #2b2447;
+  --skeleton-a: #231c3d; --skeleton-b: #2d2550;
+  --overlay: rgba(8, 5, 18, .65);
+}
