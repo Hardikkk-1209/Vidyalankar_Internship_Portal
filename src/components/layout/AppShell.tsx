@@ -1,9 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
-import { ChevronsLeft, ChevronsRight, LogOut, Menu, Moon, Sun, UserCircle2, Settings } from 'lucide-react';
+import { ChevronsLeft, ChevronsRight, LogOut, Menu, UserCircle2, Settings } from 'lucide-react';
 import { useAuth } from '@/context/AuthContext';
-import { useTheme } from '@/context/ThemeContext';
 import { supabase } from '@/lib/supabase';
 import { useOutside, useStoredState } from '@/lib/hooks';
 import { cx } from '@/lib/utils';
@@ -66,7 +65,6 @@ function ProfileMenu() {
 
 export function AppShell({ role }: { role: Role }) {
   const { profile, signOut } = useAuth();
-  const { theme, toggle } = useTheme();
   const loc = useLocation();
   const [collapsed, setCollapsed] = useStoredState('vit-sidebar-collapsed', false);
   const [open, setOpen] = useState(false);
@@ -109,9 +107,6 @@ export function AppShell({ role }: { role: Role }) {
             <div className="title"><div className="crumbs hide-sm">{roleName}{profile?.role === 'admin' ? '' : ''}</div><h1>{title}</h1></div>
             <GlobalSearch />
             <div className="top-actions">
-              <button className="icon-btn" onClick={toggle} aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`} title="Toggle theme">
-                {theme === 'dark' ? <Sun size={19} /> : <Moon size={19} />}
-              </button>
               <NotificationBell />
               <ProfileMenu />
             </div>

@@ -158,7 +158,6 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
 @media (max-width: 640px) { .modal-head, .modal-body, .modal-foot { padding-left: 18px; padding-right: 18px; } .overlay { padding: 10px; } }
 .toasts { position: fixed; right: 22px; bottom: 22px; display: flex; flex-direction: column; gap: 10px; z-index: 200; max-width: calc(100vw - 32px); }
 .toast { display: flex; gap: 12px; align-items: flex-start; background: var(--ink); color: var(--panel); padding: 14px 16px; border-radius: 16px; box-shadow: var(--shadow-lg); min-width: 280px; max-width: 420px; animation: rise .25s ease both; font-size: 14px; font-weight: 600; }
-:root[data-theme='dark'] .toast { background: var(--panel-3); color: var(--ink); border: 1px solid var(--line-strong); }
 .toast svg { flex: none; margin-top: 1px; } .toast.ok svg { color: #55d9a0; } .toast.bad svg { color: #ff8d7b; } .toast.info svg { color: #8fb0ff; }
 .toast button { margin-left: auto; background: none; border: 0; color: inherit; opacity: .6; padding: 0; }
 
@@ -273,7 +272,6 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
 .auth-switch { display: flex; gap: 6px; flex-wrap: wrap; font-size: 13.5px; color: var(--ink-2); }
 .role-links { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--ink-3); border-top: 1px solid var(--line); padding-top: 16px; }
 .role-links a { font-weight: 700; color: var(--ink-2); } .role-links a:hover { color: var(--ink); text-decoration: underline; }
-.top-float { position: fixed; top: 20px; right: 20px; z-index: 20; }
 @media (max-width: 860px) { .auth-shell { grid-template-columns: 1fr; border-radius: 20px; min-height: 0; } .auth-art { display: none; } .auth-form { padding: 28px 22px; } .auth-page { padding: 12px; place-items: start center; } }
 
 /* public portfolio / full screen messages */
@@ -439,6 +437,5 @@ a:hover > .stat, button.stat:hover { transform: translateY(-2px); }
 /* sidebar brand: official logo with the portal name beneath */
 .brand { flex-direction: column; align-items: flex-start; gap: 8px; padding: 4px 8px 18px; }
 .logo-img { display: block; object-fit: contain; border-radius: 6px; }
-[data-theme='dark'] .logo-img { background: #fff; padding: 3px 5px; }
 .collapsed .brand { align-items: center; padding-left: 0; padding-right: 0; }
 .tabs { scrollbar-width: none; } .tabs::-webkit-scrollbar { display: none; }
